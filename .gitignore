@@ -1,0 +1,15 @@
+# Project files kept out of the repo
+Report.pdf
+Video link.txt
+
+# Secrets
+.env
+
+# Generated vector store
+faiss_index/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
